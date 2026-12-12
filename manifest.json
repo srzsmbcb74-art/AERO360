@@ -1,12 +1,12 @@
 {
   "name": "AERO 360",
   "short_name": "AERO 360",
-  "id": "/AERO360/",
-  "start_url": "/AERO360/",
-  "scope": "/AERO360/",
+  "id": "/aero360-app",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#0b1220",
-  "theme_color": "#101d30",
+  "background_color": "#0b0e14",
+  "theme_color": "#10151e",
   "icons": [
     {
       "src": "icon-192.png",
