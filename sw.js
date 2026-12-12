@@ -1,4 +1,4 @@
-const CACHE = 'aero360-v0.1.4';
+const CACHE = 'aero360-v0.2.0';
 const ROOT = '/';
 const ASSETS = [ROOT, ROOT+'index.html', ROOT+'manifest.json', ROOT+'icon-192.png', ROOT+'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
