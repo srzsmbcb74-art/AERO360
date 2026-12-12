@@ -1,9 +1,9 @@
 {
   "name": "AERO 360",
   "short_name": "AERO 360",
-  "id": "./",
-  "start_url": "./",
-  "scope": "./",
+  "id": "/AERO360/",
+  "start_url": "/AERO360/",
+  "scope": "/AERO360/",
   "display": "standalone",
   "background_color": "#0b1220",
   "theme_color": "#101d30",
